@@ -1,0 +1,29 @@
+# Advanced PID Line Follower Robot
+
+## Project Description
+An Arduino Nano-based line follower robot designed for high-speed track navigation using PID control.
+
+## Hardware Components
+- Arduino Nano (ATmega328P)
+- 8 Analog IR Sensors
+- TB6612FNG Motor Driver
+- Two DC Motors
+- Calibration Button
+- Start/Stop Button
+- LEDs
+
+## Features
+- PID-based line following
+- Automatic sensor calibration
+- Line-loss recovery
+- Sharp-turn handling
+- Dynamic speed adjustment
+- Line-lock tracking
+
+## Programming
+- Language: C++
+- IDE: Arduino IDE
+- Controller: Arduino Nano
+
+## Source Code
+The complete Arduino source code is available in `LineFollower.ino`.
